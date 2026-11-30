@@ -1,8 +1,10 @@
 name: Vercel Preview Deployment
 
+# Disabled for pull requests: preview deploys are not needed while the app has a
+# single user and the Vercel secrets are not configured. Run manually from the
+# Actions tab, or restore the pull_request trigger to re-enable.
 on:
-  pull_request:
-    types: [opened, synchronize, reopened]
+  workflow_dispatch:
 
 concurrency:
   group: preview-${{ github.head_ref }}
