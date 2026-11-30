@@ -229,3 +229,11 @@ MIT License - see [LICENSE](LICENSE) for details.
 - Built for K-beauty brand managers
 - Designed for Korean e-commerce channels
 - Powered by [Supabase](https://supabase.com) and [Next.js](https://nextjs.org)
+
+---
+
+## Dogfooding: SmartStore Ops
+
+A side track that applies PromoHub's pricing and P&L ideas to the maintainer's own Naver SmartStore first; only features proven there become SaaS candidates. It does not change the Phase 1-3 roadmap, and the only code is a monthly P&L calculator in `packages/smartstore-ops`.
+
+See [strategy](docs/smartstore-ops/strategy.md), [December plan](docs/smartstore-ops/december-plan.md), [augmentation map](docs/smartstore-ops/augmentation-map.md), and [backlog](docs/smartstore-ops/backlog.md).
