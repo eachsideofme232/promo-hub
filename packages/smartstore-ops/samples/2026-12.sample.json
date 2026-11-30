@@ -1,0 +1,35 @@
+{
+  "_comment": "샘플 입력. 실제 판매 데이터가 아니다. 한 줄 = 한 달의 한 상품. feeRate를 줄에 적으면 설정값 대신 그 값을 쓴다.",
+  "lines": [
+    {
+      "month": "2026-12",
+      "sku": "SAMPLE-001",
+      "name": "샘플 상품 A",
+      "unitPrice": 19900,
+      "quantity": 30,
+      "unitCost": 9500,
+      "shippingPerUnit": 3000,
+      "adSpend": 60000
+    },
+    {
+      "month": "2026-12",
+      "sku": "SAMPLE-002",
+      "name": "샘플 상품 B",
+      "unitPrice": 12900,
+      "quantity": 12,
+      "unitCost": 7000,
+      "shippingPerUnit": 3000,
+      "adSpend": 25000
+    },
+    {
+      "month": "2027-01",
+      "sku": "SAMPLE-001",
+      "name": "샘플 상품 A",
+      "unitPrice": 19900,
+      "quantity": 8,
+      "unitCost": 9500,
+      "shippingPerUnit": 3000,
+      "adSpend": 0
+    }
+  ]
+}

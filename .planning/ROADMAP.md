@@ -157,3 +157,7 @@ Note: Phases 2 and 3 both depend only on Phase 1 and could execute in parallel. 
 | 6. P&L Engine | 0/2 | Not started | - |
 | 7. ROI Analysis & Visualization | 0/1 | Not started | - |
 | 8. Team Management & Export | 0/1 | Not started | - |
+
+## Dogfooding: SmartStore Ops
+
+A side track outside the numbered phases: PromoHub's pricing and P&L ideas are used on the maintainer's own Naver SmartStore first, and only features proven there are proposed as SaaS candidates. Phases 1-8 above are unchanged. Docs: `docs/smartstore-ops/` (strategy, December plan, augmentation map, backlog). Code: `packages/smartstore-ops` (monthly P&L calculator only; automation stays in the backlog).
